@@ -30,3 +30,4 @@ All tests are implemented under `tests/king_in_the_hill_tests.move` and use `sui
 ## License
 
 No license specified. Add one to `Move.toml` and this README if you intend to publish.
+.........................................................................................

@@ -1,0 +1,27 @@
+# Build artifacts
+build/
+out/
+
+# Move local cache
+.move/
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Node / deps
+node_modules/
+
+# Temporary files
+tmp/
+
+# Sui specific
+/dist/
+
+# Secrets
+secret.key
+.env
